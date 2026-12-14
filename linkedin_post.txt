@@ -1,0 +1,15 @@
+📐 Data Modelling: my Sales Star Schema
+
+This task was about organising sales data so reports stay simple and fast.
+
+⭐ 1 fact table: fact_sales
+🔷 4 dimensions: date, product, customer, region
+🔗 One-to-many relationships connected by keys
+
+My takeaway: facts tell you what happened, dimensions tell you who, what, when and where.
+
+Next, I want to add cost data and analyse profit.
+
+GitHub: [your repo link]
+
+#DataModelling #PowerBI #StarSchema #DataAnalytics #BTech #AIandDS

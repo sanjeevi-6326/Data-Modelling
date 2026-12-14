@@ -1,0 +1,3 @@
+Total Sales = SUM(fact_sales[Amount])
+Total Quantity = SUM(fact_sales[Quantity])
+Sales YTD = TOTALYTD([Total Sales], dim_date[Date])
